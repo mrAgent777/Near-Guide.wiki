@@ -19,6 +19,7 @@
 ![w3](https://user-images.githubusercontent.com/101806416/179422129-28090d63-6458-4e65-bde7-95b2e068d90f.png)
 ![w4](https://user-images.githubusercontent.com/101806416/179422131-6a5d6e8c-7b71-4ce3-8ad3-28cc113c5902.png)
 ![htop](https://user-images.githubusercontent.com/101806416/179506415-39f3db04-948d-4f4e-937c-32e72b8c3738.png)
+![hardware](https://user-images.githubusercontent.com/101806416/179969052-93251af9-265c-4b61-b6ae-f571d937629b.png)
 
 
 
